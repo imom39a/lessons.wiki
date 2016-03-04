@@ -1,39 +1,39 @@
 # Mac OSX Bootstrapping
 
 
-# Install xcode command line tools
+### Install xcode command line tools
 ```
 xcode-select --install
 ```
 
-# Install homebrew
+### Install homebrew
 ```
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
-# Install brew-cask
+### Install brew-cask
 ```
 brew install caskroom/cask/brew-cask
 ```
 
-# Enable access to older versions through brew
+### Enable access to older versions through brew
 ```
 brew tap caskroom/versions
 brew tap homebrew/versions
 ```
 
-# Install Casks
+### Install Casks
 ```
 brew cask install java7 java dockertoolbox cloudfoundry-cli
 ```
 
-# Install useful dev tools
+### Install useful dev tools
 ```
 brew install maven node git
 npm install -g bower grunt-cli
 ```
 
-## Additional Tools
+#### Additional Tools
 This is a list of additional tools you may want to install:
 * IDEs:
   * [Spring Tool Suite](https://spring.io/tools) - Eclipse with extra tools for working with Spring. `brew cask install sts`
