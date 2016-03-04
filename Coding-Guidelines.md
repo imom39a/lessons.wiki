@@ -12,7 +12,7 @@
          - Update the addressed member or create it with the specified ID if it does not exist.
       - `DELETE`
          -  Delete the addressed member.
-   - [See here also](https://github.build.ge.com/PGS-AGILE-COE/smart-outage/wiki/REST-Guidelines)
+   - [See here also](https://github.com/imom39a/myown/wiki/REST-Guidelines)
 
 ## Configuration ##
 Application Configuration should be handled via environment variables instead of property files
