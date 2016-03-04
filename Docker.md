@@ -52,4 +52,4 @@
 
  - For example, to copy the predix main log to your current local folder, run the following:
 
-```docker cp docker-container:/predix/predix-core/kernel/log/dsp.log .```
+```docker cp docker-container-name:/predix/predix-core/kernel/log/dsp.log .```
