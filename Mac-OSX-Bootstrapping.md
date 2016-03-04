@@ -1,22 +1,5 @@
 # Mac OSX Bootstrapping
 
-### Tools installed
-* Git - Updated version from the base OSX install
-* Maven
-* [Homebrew](http://brew.sh/) - Command line package manager
-* Java 7 JDK
-* NodeJS
-
-## Installation
-1. Run the installer script. This installs the tools and base configuration.
-
-    ```bash
-    sh -c "`curl -fsSL https://github.build.ge.com/raw/212392778/pw-mac-bootstrap/master/install.sh`"
-    ```
-2. Accept the command line tools installer. Do not press Return in the command prompt until the installer has completed.
-
-3. Install additional tools.
-
 ## Additional Tools
 This is a list of additional tools you may want to install:
 * IDEs:
