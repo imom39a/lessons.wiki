@@ -1,18 +1,5 @@
 # Mac OSX Bootstrapping
 
-## Quick Start
-Please run:
-```bash
-sh -c "`curl -fsSL https://github.build.ge.com/raw/212392778/pw-mac-bootstrap/master/install.sh`"
-```
-
-## What does this script do?
-This script installs a number of tools used for development along with some configuration files
-with important settings such as the proxy pre-configured. The goal is to get a workstation ready
-to start developing with minimal effort. The choice in tools and configuration is completely
-subjective, so it will not fit all needs. Some care was taken not to include too many personal
-opinions in the configuration of tools.
-
 ### Tools installed
 * Git - Updated version from the base OSX install
 * Maven
