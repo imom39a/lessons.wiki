@@ -1,4 +1,4 @@
-## Helpful docker-compose commands
+#### Helpful docker-compose commands
 
 - Create the docker containers and start the docker compose setup:
 
@@ -28,7 +28,7 @@
 
 ```docker-compose rm```
 
-## Helpful docker commands
+#### Helpful docker commands
 
 - List all running docker containers:
 
